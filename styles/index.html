@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Digital Resume</title>
+        <link rel="stylesheet" href="./style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="container-main">
+            <section class="section-page" id="wrapper--hero">
+                <img src="../images/anonymous software_eng.png" id="profile-pic" alt="Anonymous User">
+                <div>
+                    <h1 class="user-name">Anonymous User</h1>
+                    <p id="bio">Software Engineer @ <a href="">MNC</a> | <a href="">Instructor</a> | <a href="">Youtuber</a> | <a href="">Engineer</a></p>
+                    <p id="email">📧 anonymous@gmail.com</p>
+                </div>
+            </section>
+        </div>
+
+        <div id="theme-switcher">
+            <div class="theme" id="theme-light" data-theme="light"></div>
+            <div class="theme" id="theme-dark" data-theme="dark"></div>
+        </div>
+        <section class="section-page">
+            <div id="socials--list">
+                <a href=""target="_blank">Youtube</a>
+                <a href=""target="_blank">Twitter</a>
+                <a href=""target="_blank">Linkedin</a>
+                <a href=""target="_blank">Github</a>
+                <a href=""target="_blank">Download Resume</a>
+
+            </div>
+        </section>
+
+        <section class="section--page">
+            <h2>Skills&Qualifications</h2>
+            <ul id="qualifications--list">
+                <li>10 years experience in Full Stack Development</li>
+                <li>Expertise in JavaScript, Python, and Java</li>
+                <li>Proficient in React, Node.js, and Django</li>
+                <li>Strong problem-solving and communication skills</li>
+            </ul>
+        </section>
+    <section class="section--page">
+        <h2>Tech stack Skills</h2>
+        <div id="tech-stack--list">
+            <div class="card--techstack"><span>Python, JavaScript, NodeJS </span></div>
+            <div class="card--techstack"><span>Django, Express, Flask, FastAPI</span></div>
+            <div class="card--techstack"><span>React, NextJS</span></div>
+            <div class="card--techstack"><span>Postgres, MongoDB, MySQL</span></div>
+    </section>
+
+    <section class="section--page">
+        <h2>Work History</h2>
+        
+        <div class="work-history-item">
+            <div class="work-header">
+                <h3>Senior Software Engineer</h3>
+                <span class="work-duration">2020 - Present</span>
+            </div>
+            <p class="work-company">Tech Company Inc.</p>
+            <ul class="work-details">
+                <li>Led development of microservices architecture serving 100K+ users</li>
+                <li>Mentored junior developers and conducted code reviews</li>
+                <li>Optimized database queries reducing load time by 40%</li>
+            </ul>
+        </div>
+
+        <div class="work-history-item">
+            <div class="work-header">
+                <h3>Full Stack Developer</h3>
+                <span class="work-duration">2017 - 2020</span>
+            </div>
+            <p class="work-company">Digital Solutions Ltd.</p>
+            <ul class="work-details">
+                <li>Built responsive web applications using React and Node.js</li>
+                <li>Implemented RESTful APIs for mobile and web clients</li>
+                <li>Collaborated with design and product teams</li>
+            </ul>
+        </div>
+
+        <div class="work-history-item">
+            <div class="work-header">
+                <h3>Junior Developer</h3>
+                <span class="work-duration">2015 - 2017</span>
+            </div>
+            <p class="work-company">StartUp Ventures</p>
+            <ul class="work-details">
+                <li>Developed features for web and mobile applications</li>
+                <li>Fixed bugs and improved code performance</li>
+                <li>Participated in agile development processes</li>
+            </ul>
+        </div>
+    </section>
+        
+        <script src="./themeSwitcher.js"></script>
+    </body>
+</html>
